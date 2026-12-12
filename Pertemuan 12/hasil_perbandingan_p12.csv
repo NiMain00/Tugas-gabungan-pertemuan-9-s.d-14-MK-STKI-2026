@@ -1,0 +1,4 @@
+qid,query,relevan (label),BM25 top-3,Dense top-3,relevan hanya di Dense,relevan hanya di BM25
+Q1,bagaimana AI mempengaruhi nilai kuliah,"D01, D02","D02, D03","D04, D02, D03",-,-
+Q2,cara mengurus KRS yang telat,"D05, D08",(kosong),"D01, D02, D03",-,-
+Q3,bantuan mencari jurnal di perpustakaan online,D06,D06,"D06, D07, D05",-,-
